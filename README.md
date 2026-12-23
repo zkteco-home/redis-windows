@@ -1,5 +1,6 @@
 
 # This is an unofficial version of Redis for Windows X64<!-- [zkteco-home](https://github.com/zkteco-home/redis-windows)-->
+## If no further stars are received, I will stop maintaining this project
 
 It includes several new user-facing features, significant performance
 optimizations, and many other improvements. It also includes changes that
